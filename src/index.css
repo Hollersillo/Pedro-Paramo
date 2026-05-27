@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:ital,wght@0,300;0,400;1,300&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Custom palette of Magic Realism: Sepias, Ashes, Ocres */
+  --color-comala-950: #1a1614; /* Deep charcoal charcoal with warm undertones */
+  --color-comala-900: #29221e; /* Dark burnt soil */
+  --color-comala-800: #3e332d; /* Burnt umber */
+  --color-comala-700: #55473e; /* Ash clay */
+  --color-comala-600: #6f5d52; /* Desert dust */
+  --color-comala-500: #8a766a; /* Dry earth sepia */
+  --color-comala-400: #aa978b; /* Grains of sand */
+  --color-comala-300: #cbbbae; /* Pale ash */
+  --color-comala-200: #e5ded7; /* Bone white chalk */
+  --color-comala-100: #f4f0eb; /* Comala noon glare */
+  --color-comala-50:  #FAF8F5; /* Sheet of paper ghost */
+  
+  --color-ocre-solid: #c09250; /* Sunburnt dry corn ocre */
+  --color-ocre-hover: #dfa85b;
+}
+
+/* Custom background animations and textures */
+@layer utilities {
+  .comala-noise-bg {
+    background-image: radial-gradient(rgba(138, 118, 106, 0.1) 1px, transparent 0), radial-gradient(rgba(138, 118, 106, 0.1) 1px, transparent 0);
+    background-size: 16px 16px;
+    background-position: 0 0, 8px 8px;
+  }
+  
+  .burnt-border {
+    border-image: linear-gradient(to right, #3e332d, #aa978b, #3e332d) 1;
+  }
+}
+
+/* Custom animations for murmurs and ghostly hover states */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes murmur-pulse {
+  0%, 100% { opacity: 0.25; filter: blur(0.5px); }
+  50% { opacity: 0.6; filter: blur(0px); }
+}
+
+.animate-ghost-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-murmur {
+  animation: murmur-pulse 4s ease-in-out infinite;
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-comala-950);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-comala-800);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-comala-700);
+}
+

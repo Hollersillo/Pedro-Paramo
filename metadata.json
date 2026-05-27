@@ -1,0 +1,6 @@
+{
+  "name": "Guía de Estudio Pedro Páramo",
+  "description": "Una guía de estudio interactiva y estética de Pedro Páramo de Juan Rulfo pensada para la preparación de la prueba de acceso chilena (PAES)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
